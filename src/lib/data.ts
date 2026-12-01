@@ -1096,8 +1096,8 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1713,
-      "dieselPrice": 1729,
+      "gasolinePrice": 1813,
+      "dieselPrice": 1803,
       "lpgPrice": 1301,
       "hasEvCharger": true,
       "evChargersCount": 6,
@@ -1523,7 +1523,7 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1829,
+      "gasolinePrice": 1825,
       "dieselPrice": 1819,
       "lpgPrice": 1149,
       "hasEvCharger": true,
@@ -2821,7 +2821,7 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1788,
+      "gasolinePrice": 1798,
       "dieselPrice": 1823,
       "lpgPrice": 1199,
       "hasEvCharger": true,
@@ -3227,8 +3227,8 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1843,
-      "dieselPrice": 1833,
+      "gasolinePrice": 1834,
+      "dieselPrice": 1829,
       "lpgPrice": 1170,
       "hasEvCharger": true,
       "evChargersCount": 12,
@@ -3411,8 +3411,8 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1843,
-      "dieselPrice": 1833,
+      "gasolinePrice": 1834,
+      "dieselPrice": 1829,
       "lpgPrice": 1170,
       "hasEvCharger": true,
       "evChargersCount": 12,
@@ -3895,7 +3895,7 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1795,
+      "gasolinePrice": 1812,
       "dieselPrice": 1814,
       "lpgPrice": 1224,
       "hasEvCharger": true,
@@ -4065,7 +4065,7 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1841,
+      "gasolinePrice": 1840,
       "dieselPrice": 1829,
       "lpgPrice": 1234,
       "hasEvCharger": true,
@@ -4250,7 +4250,7 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1799,
+      "gasolinePrice": 1812,
       "dieselPrice": 1819,
       "lpgPrice": null,
       "hasEvCharger": true,
@@ -4378,7 +4378,7 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1785,
+      "gasolinePrice": 1775,
       "dieselPrice": 1819,
       "lpgPrice": 1222,
       "hasEvCharger": true,
@@ -4507,7 +4507,7 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1785,
+      "gasolinePrice": 1775,
       "dieselPrice": 1819,
       "lpgPrice": null,
       "hasEvCharger": true,
@@ -4643,8 +4643,8 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 0,
-      "dieselPrice": 0,
+      "gasolinePrice": 1776,
+      "dieselPrice": 1818,
       "lpgPrice": 1234,
       "hasEvCharger": true,
       "evChargersCount": 8,
@@ -4769,7 +4769,7 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1786,
+      "gasolinePrice": 1776,
       "dieselPrice": 1818,
       "lpgPrice": 1234,
       "hasEvCharger": true,
@@ -5308,8 +5308,8 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1799,
-      "dieselPrice": 1819,
+      "gasolinePrice": 0,
+      "dieselPrice": 0,
       "lpgPrice": 1179,
       "hasEvCharger": true,
       "evChargersCount": 12,
@@ -5437,7 +5437,7 @@ export const serviceAreas: ServiceArea[] = [
     "gasStation": {
       "brand": "알뜰주유소",
       "gasolinePrice": 1843,
-      "dieselPrice": 1833,
+      "dieselPrice": 1831,
       "lpgPrice": 1237,
       "hasEvCharger": true,
       "evChargersCount": 6,
@@ -8547,8 +8547,8 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1845,
-      "dieselPrice": 1836,
+      "gasolinePrice": 1834,
+      "dieselPrice": 1829,
       "lpgPrice": 1185,
       "hasEvCharger": true,
       "evChargersCount": 12,
@@ -8705,8 +8705,8 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1845,
-      "dieselPrice": 1836,
+      "gasolinePrice": 1834,
+      "dieselPrice": 1829,
       "lpgPrice": 1185,
       "hasEvCharger": true,
       "evChargersCount": 12,
@@ -8886,7 +8886,7 @@ export const serviceAreas: ServiceArea[] = [
     "gasStation": {
       "brand": "알뜰주유소",
       "gasolinePrice": 1834,
-      "dieselPrice": 1830,
+      "dieselPrice": 1829,
       "lpgPrice": null,
       "hasEvCharger": true,
       "evChargersCount": 8,
@@ -10684,7 +10684,7 @@ export const serviceAreas: ServiceArea[] = [
       "brand": "SK에너지",
       "gasolinePrice": 0,
       "dieselPrice": 0,
-      "lpgPrice": null,
+      "lpgPrice": 1325,
       "hasEvCharger": true,
       "evChargersCount": 12,
       "hasHydrogen": false
@@ -11878,8 +11878,8 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1845,
-      "dieselPrice": 1836,
+      "gasolinePrice": 1834,
+      "dieselPrice": 1829,
       "lpgPrice": 1170,
       "hasEvCharger": true,
       "evChargersCount": 8,
@@ -13554,8 +13554,8 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1750,
-      "dieselPrice": 1721,
+      "gasolinePrice": 1813,
+      "dieselPrice": 1803,
       "lpgPrice": 1281,
       "hasEvCharger": true,
       "evChargersCount": 4,
@@ -13917,8 +13917,8 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1751,
-      "dieselPrice": 1710,
+      "gasolinePrice": 1813,
+      "dieselPrice": 1803,
       "lpgPrice": 1261,
       "hasEvCharger": true,
       "evChargersCount": 8,
@@ -14835,8 +14835,8 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1848,
-      "dieselPrice": 1838,
+      "gasolinePrice": 1839,
+      "dieselPrice": 1829,
       "lpgPrice": 1289,
       "hasEvCharger": true,
       "evChargersCount": 4,
@@ -15120,7 +15120,7 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1818,
+      "gasolinePrice": 1839,
       "dieselPrice": 1829,
       "lpgPrice": 1279,
       "hasEvCharger": true,
@@ -16449,7 +16449,7 @@ export const serviceAreas: ServiceArea[] = [
     "gasStation": {
       "brand": "알뜰주유소",
       "gasolinePrice": 1834,
-      "dieselPrice": 1830,
+      "dieselPrice": 1829,
       "lpgPrice": 1265,
       "hasEvCharger": true,
       "evChargersCount": 10,
@@ -16925,8 +16925,8 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1839,
-      "dieselPrice": 1830,
+      "gasolinePrice": 1837,
+      "dieselPrice": 1828,
       "lpgPrice": 1265,
       "hasEvCharger": true,
       "evChargersCount": 8,
@@ -17982,7 +17982,7 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1841,
+      "gasolinePrice": 1840,
       "dieselPrice": 1829,
       "lpgPrice": 1234,
       "hasEvCharger": true,
@@ -18941,7 +18941,7 @@ export const serviceAreas: ServiceArea[] = [
       "brand": "알뜰주유소",
       "gasolinePrice": 1832,
       "dieselPrice": 1822,
-      "lpgPrice": null,
+      "lpgPrice": 1297,
       "hasEvCharger": true,
       "evChargersCount": 8,
       "hasHydrogen": true
@@ -19559,7 +19559,7 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1841,
+      "gasolinePrice": 1840,
       "dieselPrice": 1829,
       "lpgPrice": 1257,
       "hasEvCharger": true,
@@ -19652,8 +19652,8 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1839,
-      "dieselPrice": 1829,
+      "gasolinePrice": 1829,
+      "dieselPrice": 1817,
       "lpgPrice": 1299,
       "hasEvCharger": true,
       "evChargersCount": 12,
@@ -19853,7 +19853,7 @@ export const serviceAreas: ServiceArea[] = [
       "brand": "알뜰주유소",
       "gasolinePrice": 1838,
       "dieselPrice": 1828,
-      "lpgPrice": 1239,
+      "lpgPrice": null,
       "hasEvCharger": true,
       "evChargersCount": 4,
       "hasHydrogen": true
@@ -20140,7 +20140,7 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1841,
+      "gasolinePrice": 1840,
       "dieselPrice": 1829,
       "lpgPrice": 1204,
       "hasEvCharger": true,
@@ -20725,8 +20725,8 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1845,
-      "dieselPrice": 1836,
+      "gasolinePrice": 0,
+      "dieselPrice": 0,
       "lpgPrice": null,
       "hasEvCharger": true,
       "evChargersCount": 4,
@@ -20918,7 +20918,7 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1788,
+      "gasolinePrice": 1798,
       "dieselPrice": 1826,
       "lpgPrice": 1269,
       "hasEvCharger": true,
@@ -21130,8 +21130,8 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1830,
-      "dieselPrice": 1820,
+      "gasolinePrice": 1836,
+      "dieselPrice": 1832,
       "lpgPrice": 1299,
       "hasEvCharger": true,
       "evChargersCount": 6,
@@ -22543,8 +22543,8 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1799,
-      "dieselPrice": 1789,
+      "gasolinePrice": 1813,
+      "dieselPrice": 1803,
       "lpgPrice": 1261,
       "hasEvCharger": true,
       "evChargersCount": 6,
@@ -22822,10 +22822,6 @@ export const serviceAreas: ServiceArea[] = [
         "price": 10000
       },
       {
-        "name": "냄비김치우동",
-        "price": 8000
-      },
-      {
         "name": "대파육개장",
         "price": 11000
       },
@@ -22842,14 +22838,6 @@ export const serviceAreas: ServiceArea[] = [
         "price": 12000
       },
       {
-        "name": "닭다리곰탕",
-        "price": 14000
-      },
-      {
-        "name": "오색비빔밥",
-        "price": 10000
-      },
-      {
         "name": "떡라면",
         "price": 5000
       },
@@ -22860,14 +22848,14 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "brandStores": [
       {
-        "name": "로띠번",
+        "name": "할리스커피",
         "description": "입점 브랜드 매장입니다.",
-        "hours": "07:30 ~ 20:00"
+        "hours": "08:00 ~ 20:00"
       },
       {
-        "name": "드롭탑(커피전문점)",
+        "name": "로띠번",
         "description": "입점 브랜드 매장입니다.",
-        "hours": "07:30 ~ 20:00"
+        "hours": "08:00 ~ 20:00"
       },
       {
         "name": "기타",
@@ -22999,8 +22987,8 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1760,
-      "dieselPrice": 1725,
+      "gasolinePrice": 1813,
+      "dieselPrice": 1803,
       "lpgPrice": 1316,
       "hasEvCharger": true,
       "evChargersCount": 4,
@@ -23318,8 +23306,8 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1844,
-      "dieselPrice": 1833,
+      "gasolinePrice": 1839,
+      "dieselPrice": 1829,
       "lpgPrice": null,
       "hasEvCharger": true,
       "evChargersCount": 8,
@@ -23647,8 +23635,8 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1829,
-      "dieselPrice": 1835,
+      "gasolinePrice": 1844,
+      "dieselPrice": 1834,
       "lpgPrice": 1299,
       "hasEvCharger": true,
       "evChargersCount": 6,
@@ -24565,6 +24553,18 @@ export const serviceAreas: ServiceArea[] = [
       {
         "name": "맑은나주곰탕",
         "price": 12000
+      },
+      {
+        "name": "중화볶음밥",
+        "price": 10000
+      },
+      {
+        "name": "덕평비빔밥",
+        "price": 10000
+      },
+      {
+        "name": "칡냉면",
+        "price": 12000
       }
     ],
     "brandStores": [
@@ -25200,8 +25200,8 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1819,
-      "dieselPrice": 1809,
+      "gasolinePrice": 1813,
+      "dieselPrice": 1803,
       "lpgPrice": 1311,
       "hasEvCharger": true,
       "evChargersCount": 10,
@@ -25342,8 +25342,8 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1830,
-      "dieselPrice": 1820,
+      "gasolinePrice": 1839,
+      "dieselPrice": 1829,
       "lpgPrice": null,
       "hasEvCharger": true,
       "evChargersCount": 10,
@@ -25785,8 +25785,8 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1839,
-      "dieselPrice": 1829,
+      "gasolinePrice": 1844,
+      "dieselPrice": 1834,
       "lpgPrice": 1250,
       "hasEvCharger": true,
       "evChargersCount": 10,
@@ -26522,8 +26522,8 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1839,
-      "dieselPrice": 1829,
+      "gasolinePrice": 0,
+      "dieselPrice": 0,
       "lpgPrice": 1272,
       "hasEvCharger": true,
       "evChargersCount": 4,
@@ -27111,8 +27111,8 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1844,
-      "dieselPrice": 1833,
+      "gasolinePrice": 1842,
+      "dieselPrice": 1831,
       "lpgPrice": 1273,
       "hasEvCharger": true,
       "evChargersCount": 8,
@@ -27266,7 +27266,7 @@ export const serviceAreas: ServiceArea[] = [
     "gasStation": {
       "brand": "알뜰주유소",
       "gasolinePrice": 1834,
-      "dieselPrice": 1830,
+      "dieselPrice": 1829,
       "lpgPrice": 1250,
       "hasEvCharger": true,
       "evChargersCount": 8,
@@ -27976,8 +27976,8 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1839,
-      "dieselPrice": 1829,
+      "gasolinePrice": 1844,
+      "dieselPrice": 1834,
       "lpgPrice": 1250,
       "hasEvCharger": true,
       "evChargersCount": 10,
@@ -28140,8 +28140,8 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1845,
-      "dieselPrice": 1835,
+      "gasolinePrice": 1843,
+      "dieselPrice": 1833,
       "lpgPrice": 1289,
       "hasEvCharger": true,
       "evChargersCount": 6,
@@ -28292,7 +28292,7 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1838,
+      "gasolinePrice": 1813,
       "dieselPrice": 1818,
       "lpgPrice": 1243,
       "hasEvCharger": true,
@@ -28453,8 +28453,8 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1760,
-      "dieselPrice": 1724,
+      "gasolinePrice": 1813,
+      "dieselPrice": 1803,
       "lpgPrice": 1331,
       "hasEvCharger": true,
       "evChargersCount": 6,
@@ -28906,7 +28906,7 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1799,
+      "gasolinePrice": 1835,
       "dieselPrice": 1825,
       "lpgPrice": 1224,
       "hasEvCharger": true,
@@ -29968,8 +29968,8 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1809,
-      "dieselPrice": 1789,
+      "gasolinePrice": 1813,
+      "dieselPrice": 1803,
       "lpgPrice": 1331,
       "hasEvCharger": true,
       "evChargersCount": 12,
@@ -30548,8 +30548,8 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1829,
-      "dieselPrice": 1835,
+      "gasolinePrice": 1844,
+      "dieselPrice": 1834,
       "lpgPrice": 1299,
       "hasEvCharger": true,
       "evChargersCount": 12,
@@ -30705,8 +30705,8 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1809,
-      "dieselPrice": 1799,
+      "gasolinePrice": 1813,
+      "dieselPrice": 1803,
       "lpgPrice": 1326,
       "hasEvCharger": true,
       "evChargersCount": 6,
@@ -31316,7 +31316,7 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1788,
+      "gasolinePrice": 1798,
       "dieselPrice": 1823,
       "lpgPrice": 1194,
       "hasEvCharger": true,
@@ -31466,7 +31466,7 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1788,
+      "gasolinePrice": 1798,
       "dieselPrice": 1823,
       "lpgPrice": 1194,
       "hasEvCharger": true,
@@ -31612,7 +31612,7 @@ export const serviceAreas: ServiceArea[] = [
     "gasStation": {
       "brand": "알뜰주유소",
       "gasolinePrice": 1839,
-      "dieselPrice": 1819,
+      "dieselPrice": 1829,
       "lpgPrice": null,
       "hasEvCharger": true,
       "evChargersCount": 6,
@@ -31750,8 +31750,8 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1879,
-      "dieselPrice": 1867,
+      "gasolinePrice": 0,
+      "dieselPrice": 0,
       "lpgPrice": null,
       "hasEvCharger": true,
       "evChargersCount": 12,
@@ -31892,7 +31892,7 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1841,
+      "gasolinePrice": 1840,
       "dieselPrice": 1829,
       "lpgPrice": null,
       "hasEvCharger": true,
@@ -32620,7 +32620,7 @@ export const serviceAreas: ServiceArea[] = [
     "gasStation": {
       "brand": "알뜰주유소",
       "gasolinePrice": 1843,
-      "dieselPrice": 1833,
+      "dieselPrice": 1831,
       "lpgPrice": 1237,
       "hasEvCharger": true,
       "evChargersCount": 10,
@@ -38478,8 +38478,8 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1864,
-      "dieselPrice": 1853,
+      "gasolinePrice": 0,
+      "dieselPrice": 0,
       "lpgPrice": null,
       "hasEvCharger": true,
       "evChargersCount": 8,
@@ -39366,7 +39366,7 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1799,
+      "gasolinePrice": 1812,
       "dieselPrice": 1825,
       "lpgPrice": null,
       "hasEvCharger": true,
@@ -39969,8 +39969,8 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1745,
-      "dieselPrice": 1716,
+      "gasolinePrice": 1813,
+      "dieselPrice": 1803,
       "lpgPrice": null,
       "hasEvCharger": true,
       "evChargersCount": 10,
@@ -41031,8 +41031,8 @@ export const serviceAreas: ServiceArea[] = [
     ],
     "gasStation": {
       "brand": "알뜰주유소",
-      "gasolinePrice": 1837,
-      "dieselPrice": 1814,
+      "gasolinePrice": 1814,
+      "dieselPrice": 1825,
       "lpgPrice": null,
       "hasEvCharger": true,
       "evChargersCount": 8,
